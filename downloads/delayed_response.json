@@ -1,0 +1,14 @@
+{
+  "args": {}, 
+  "data": "", 
+  "files": {}, 
+  "form": {}, 
+  "headers": {
+    "Accept-Encoding": "gzip", 
+    "Host": "httpbin.org", 
+    "User-Agent": "Go-Parallel-Downloader/1.0", 
+    "X-Amzn-Trace-Id": "Root=1-68d80a78-081432b74b4ba0933ff1e2d9"
+  }, 
+  "origin": "62.122.202.192", 
+  "url": "https://httpbin.org/delay/2"
+}
